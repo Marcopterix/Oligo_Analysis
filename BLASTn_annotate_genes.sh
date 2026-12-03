@@ -165,7 +165,7 @@ blastn -query ${assembly} \
        -db ${dirdb}/${db} \
        -outfmt "6 qseqid sstrand pident qcovs qstart qend evalue bitscore salltitles qseq" \
        -max_target_seqs 1 -max_hsps 1 \
-       -perc_identity 90 -evalue 1e-10 \
+       -perc_identity 70 -evalue 1e-10 \
        -num_threads 6 \
        -out ${dirout}/${ID}_gen_blastn_tmp.tsv
 
