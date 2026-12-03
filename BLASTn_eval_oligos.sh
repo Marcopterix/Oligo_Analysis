@@ -19,7 +19,7 @@ echo " -o OUTPUT directory "
 echo " -p PATH to BLAST database."
 echo " -d database name"
 echo ""
-echo "Make BLASTn db: makeblastdb -in archivo.fa -dbtype nucl -out ./organism_db"
+echo " Make BLASTn db: makeblastdb -in archivo.fa -dbtype nucl -out ./organism_db"
 echo "";
         }
 
